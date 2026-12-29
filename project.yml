@@ -1,0 +1,17 @@
+name: MyMusicPlayer
+options:
+  bundleIdPrefix: com.personal
+targets:
+  MyMusicPlayer:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - MyMusicPlayer.swift
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - audio
+        CFBundleDisplayName: Мой Плеер <3
